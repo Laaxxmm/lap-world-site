@@ -4,7 +4,7 @@ import { useState, useRef, useEffect } from "react";
 import { motion, useScroll, useTransform, useInView, AnimatePresence } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
-import { Check, ArrowRight, Menu, X, Monitor, Memory, HardDrive, Shield, CreditCard } from "lucide-react";
+import { Check, ArrowRight, Menu, X, Monitor, Cpu, HardDrive, Shield, CreditCard } from "lucide-react";
 
 interface ProcessorSelectionProps {
   onSelect: (processor: string) => void;
@@ -220,7 +220,7 @@ const CustomizationOptions = () => {
     setSelectedProcessor(processor);
   };
 
-  const handleMemorySelect = (memory: string) => {
+  const handleMemorySelect = (Cpu: string) => {
     setSelectedMemory(memory);
   };
 
